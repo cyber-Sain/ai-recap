@@ -1,4 +1,4 @@
-# AI年报生成
+# AI年报生成 · AI Recap
 
 哪一个月最忙？凌晨四点还在讨论什么？你常说的「继续」，今年一共出现了多少次？
 
@@ -8,7 +8,7 @@
 
 ## 让 Codex 帮你生成
 
-[下载源码 ZIP](https://github.com/cyber-Sain/ai-year-in-review/archive/refs/heads/main.zip)，解压后用 Codex 打开项目目录，复制下面这段话。使用默认命令时，报告只统计数据，不摘录对话原文。
+[下载源码 ZIP](https://github.com/cyber-Sain/ai-recap/archive/refs/heads/main.zip)，解压后用 Codex 打开项目目录，复制下面这段话。使用默认命令时，报告只统计数据，不摘录对话原文。
 
 > 请先阅读这个仓库的 README，用这里的原版动画和交互模板，生成我的 Codex 年度回顾。只读本机当年的可用记录，按月整理工作主题、提示词、常用指令、深夜时刻、技能和插件，解释 Token 峰值和缓存的区别。先生成可以离线打开的 HTML 并核对数据。有未覆盖的记录请告诉我。成品只保存在本地，不要提交到仓库。
 
