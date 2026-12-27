@@ -1,0 +1,31 @@
+# Generated reports and local data
+/output/
+/outputs/
+/reports/
+/profile*.json
+**/Codex*.html
+**/Codex*.json
+**/*.mp4
+**/*.wav
+**/*.mp3
+**/*.m4a
+**/*.zip
+**/*.jsonl
+**/*.jsonl.zst
+**/*.sqlite*
+**/.codex/
+.env
+.env.*
+*.log
+
+# Local Python and editor state
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

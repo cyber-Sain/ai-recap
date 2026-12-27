@@ -1,0 +1,2 @@
+# Optional on Python 3.11-3.13, only needed for compressed session logs.
+zstandard>=0.22,<1; python_version < "3.14"

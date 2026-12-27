@@ -1,0 +1,2 @@
+# Optional. MP4 also needs Chromium and FFmpeg on the host (see README).
+playwright>=1.45,<2
