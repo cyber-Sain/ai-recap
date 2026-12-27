@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-recap"
+version = "0.1.0"
+description = "Generate a local, interactive year-in-review from Codex activity."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["zstandard>=0.22,<1; python_version < '3.14'"]
+
+[project.scripts]
+ai-recap = "ai_recap.scripts.run:main"
+
+[tool.setuptools]
+include-package-data = false
+packages = ["ai_recap.scripts", "ai_recap.assets", "ai_recap.examples"]
+
+[tool.setuptools.package-dir]
+"ai_recap.scripts" = "scripts"
+"ai_recap.assets" = "assets"
+"ai_recap.examples" = "examples"
+
+[tool.setuptools.package-data]
+"ai_recap.assets" = ["*.js", "shell.html", "*.woff2", "*-OFL.txt", "orb*.webp", "pool*.webp"]
+"ai_recap.examples" = ["demo.json"]

@@ -14,9 +14,12 @@ import subprocess
 import sys
 import textwrap
 
-import analyze
-import build
-import extract
+if __package__:
+    from . import analyze, build, extract
+else:
+    import analyze
+    import build
+    import extract
 
 
 BASE = Path(__file__).resolve().parents[1]
@@ -150,8 +153,12 @@ def once():
             raise ValueError("MP4 导出未完成。HTML 和 JSON 已保留，可另行运行 render_video.py。")
 
 
-if __name__ == "__main__":
+def main():
     try:
         once()
     except (ValueError, OSError, KeyError, TypeError) as error:
         sys.exit(str(error))
+
+
+if __name__ == "__main__":
+    main()

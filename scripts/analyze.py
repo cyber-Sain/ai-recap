@@ -9,7 +9,10 @@ from pathlib import Path
 import re
 import sys
 from datetime import datetime
-import extract
+if __package__:
+    from . import extract
+else:
+    import extract
 
 # Keep the vocabulary visible and editable. Each space-delimited term is a literal.
 # Use underscores for an exact phrase containing a space.
